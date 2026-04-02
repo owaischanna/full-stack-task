@@ -1,0 +1,113 @@
+{
+  "campaigns": [
+    {
+      "id": "c001",
+      "name": "Lumiere Summer Launch",
+      "client": "Lumiere Skincare",
+      "status": "active",
+      "budget": 50000,
+      "spend": 32450,
+      "impressions": 2400000,
+      "clicks": 48000,
+      "conversions": 1200
+    },
+    {
+      "id": "c002",
+      "name": "Spring Collection Promo",
+      "client": "Fashion Forward",
+      "status": "active",
+      "budget": 75000,
+      "spend": 68900,
+      "impressions": 3200000,
+      "clicks": 64000,
+      "conversions": 2100
+    },
+    {
+      "id": "c003",
+      "name": "Tech Gadget Launch",
+      "client": "InnovateTech",
+      "status": "active",
+      "budget": 120000,
+      "spend": 95600,
+      "impressions": 5100000,
+      "clicks": 102000,
+      "conversions": 3400
+    },
+    {
+      "id": "c004",
+      "name": "Holiday Sale Event",
+      "client": "Retail Plus",
+      "status": "paused",
+      "budget": 85000,
+      "spend": 45200,
+      "impressions": 1800000,
+      "clicks": 36000,
+      "conversions": 890
+    },
+    {
+      "id": "c005",
+      "name": "Brand Awareness Push",
+      "client": "Lumiere Skincare",
+      "status": "active",
+      "budget": 45000,
+      "spend": 42100,
+      "impressions": 2800000,
+      "clicks": 56000,
+      "conversions": 1500
+    }
+  ],
+  "clients": [
+    {
+      "id": "cl001",
+      "name": "Lumiere Skincare",
+      "campaigns": 2
+    },
+    {
+      "id": "cl002",
+      "name": "Fashion Forward",
+      "campaigns": 1
+    },
+    {
+      "id": "cl003",
+      "name": "InnovateTech",
+      "campaigns": 1
+    },
+    {
+      "id": "cl004",
+      "name": "Retail Plus",
+      "campaigns": 1
+    }
+  ],
+  "chartData": [
+    { "day": "Day 1", "impressions": 150000, "clicks": 3000, "conversions": 75 },
+    { "day": "Day 2", "impressions": 165000, "clicks": 3300, "conversions": 82 },
+    { "day": "Day 3", "impressions": 172000, "clicks": 3440, "conversions": 88 },
+    { "day": "Day 4", "impressions": 185000, "clicks": 3700, "conversions": 95 },
+    { "day": "Day 5", "impressions": 192000, "clicks": 3840, "conversions": 102 },
+    { "day": "Day 6", "impressions": 205000, "clicks": 4100, "conversions": 115 },
+    { "day": "Day 7", "impressions": 218000, "clicks": 4360, "conversions": 128 },
+    { "day": "Day 8", "impressions": 225000, "clicks": 4500, "conversions": 135 },
+    { "day": "Day 9", "impressions": 238000, "clicks": 4760, "conversions": 148 },
+    { "day": "Day 10", "impressions": 245000, "clicks": 4900, "conversions": 156 },
+    { "day": "Day 11", "impressions": 258000, "clicks": 5160, "conversions": 168 },
+    { "day": "Day 12", "impressions": 265000, "clicks": 5300, "conversions": 175 },
+    { "day": "Day 13", "impressions": 278000, "clicks": 5560, "conversions": 188 },
+    { "day": "Day 14", "impressions": 285000, "clicks": 5700, "conversions": 195 },
+    { "day": "Day 15", "impressions": 298000, "clicks": 5960, "conversions": 208 },
+    { "day": "Day 16", "impressions": 305000, "clicks": 6100, "conversions": 215 },
+    { "day": "Day 17", "impressions": 318000, "clicks": 6360, "conversions": 228 },
+    { "day": "Day 18", "impressions": 325000, "clicks": 6500, "conversions": 235 },
+    { "day": "Day 19", "impressions": 338000, "clicks": 6760, "conversions": 248 },
+    { "day": "Day 20", "impressions": 345000, "clicks": 6900, "conversions": 255 },
+    { "day": "Day 21", "impressions": 358000, "clicks": 7160, "conversions": 268 },
+    { "day": "Day 22", "impressions": 365000, "clicks": 7300, "conversions": 275 },
+    { "day": "Day 23", "impressions": 378000, "clicks": 7560, "conversions": 288 },
+    { "day": "Day 24", "impressions": 385000, "clicks": 7700, "conversions": 295 },
+    { "day": "Day 25", "impressions": 398000, "clicks": 7960, "conversions": 308 },
+    { "day": "Day 26", "impressions": 405000, "clicks": 8100, "conversions": 315 },
+    { "day": "Day 27", "impressions": 418000, "clicks": 8360, "conversions": 328 },
+    { "day": "Day 28", "impressions": 425000, "clicks": 8500, "conversions": 335 },
+    { "day": "Day 29", "impressions": 438000, "clicks": 8760, "conversions": 348 },
+    { "day": "Day 30", "impressions": 445000, "clicks": 8900, "conversions": 355 }
+  ]
+}
